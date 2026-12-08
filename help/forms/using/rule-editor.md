@@ -34,11 +34,11 @@ ht-degree: 3%
 ---
 # 自适应表单规则编辑器{#adaptive-forms-rule-editor}
 
-<span class="preview">Adobe 建议使用现代、可扩展的数据捕获[核心组件](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/adaptive-forms/introduction.html?lang=zh-Hans)，以[创建新的自适应表单](/help/forms/using/create-an-adaptive-form-core-components.md)或[将自适应表单添加到 AEM Sites 页面](/help/forms/using/create-or-add-an-adaptive-form-to-aem-sites-page.md)。 这些组件代表了自适应表单创建方面的一大进步，可确保提供令人印象深刻的用户体验。 本文介绍了使用基础组件创作自适应表单的旧方法。</span>
+<span class="preview">Adobe 建议使用现代、可扩展的数据捕获[核心组件](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/adaptive-forms/introduction.html)，以[创建新的自适应表单](/help/forms/using/create-an-adaptive-form-core-components.md)或[将自适应表单添加到 AEM Sites 页面](/help/forms/using/create-or-add-an-adaptive-form-to-aem-sites-page.md)。 这些组件代表了自适应表单创建方面的一大进步，可确保提供令人印象深刻的用户体验。 本文介绍了使用基础组件创作自适应表单的旧方法。</span>
 
 | 版本 | 文章链接 |
 | -------- | ---------------------------- |
-| AEM as a Cloud Service | [单击此处](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/add-rules-and-use-expressions-in-an-adaptive-form/rule-editor.html?lang=zh-Hans) |
+| AEM as a Cloud Service | [单击此处](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/add-rules-and-use-expressions-in-an-adaptive-form/rule-editor.html) |
 | AEM 6.5 | 本文 |
 
 ## 概述 {#overview}
@@ -218,7 +218,7 @@ _
 
 ### 设置值 {#set-value-of}
 
-**规则类型的**&#x200B;设置值允许您根据是否满足指定的条件来设置表单对象的值。 该值可以设置为另一个对象的值、文本字符串、从数学表达式或函数派生的值、另一个对象的属性的值或表单数据模型服务的输出。 同样，您可以检查组件、字符串、属性或从函数或数学表达式派生的值的条件。
+]**规则类型的**[!UICONTROL &#x200B;设置值允许您根据是否满足指定的条件来设置表单对象的值。 该值可以设置为另一个对象的值、文本字符串、从数学表达式或函数派生的值、另一个对象的属性的值或表单数据模型服务的输出。 同样，您可以检查组件、字符串、属性或从函数或数学表达式派生的值的条件。
 
 “设置值”规则类型不适用于所有表单对象，例如面板和工具栏按钮。 标准的“设置值”规则具有以下结构：
 
@@ -356,10 +356,10 @@ _
 
 要根据表单数据模型定义规则，请执行以下操作：
 
-1. 从下拉列表中选择&#x200B;**服务输出**。
-1. 选择数据模型对象。
-1. 从&#x200B;**显示值**&#x200B;下拉列表中选择一个数据模型对象属性。 自适应表单中的复选框数派生自数据库中为该属性定义的实例数。
-1. 从&#x200B;**保存值**&#x200B;下拉列表中选择一个数据模型对象属性。
+1. 下拉列表中的Select **服务输出**。
+1. Select数据模型对象。
+1. 从&#x200B;**显示值**&#x200B;下拉列表中Select数据模型对象属性。 自适应表单中的复选框数派生自数据库中为该属性定义的实例数。
+1. 从&#x200B;**保存值**&#x200B;下拉列表中Select数据模型对象属性。
 
 ![FDM设置选项](assets/fdm_set_options_new.png)
 
@@ -370,13 +370,13 @@ _
 要启动规则编辑器用户界面，请执行以下操作：
 
 1. 在创作模式下打开自适应表单。
-1. 选择要为其编写规则的表单对象，然后在组件工具栏中选择![edit-rules](assets/edit-rules.png)。 此时将显示规则编辑器用户界面。
+1. Select要为其编写规则的表单对象，然后在组件工具栏中选择![edit-rules](assets/edit-rules.png)。 此时将显示规则编辑器用户界面。
 
    ![create-rules](assets/create-rules.png)
 
    此视图中列出了选定表单对象上的任何现有规则。 有关管理现有规则的信息，请参阅[管理规则](#manage-rules)。
 
-1. 选择&#x200B;**[!UICONTROL 创建]**&#x200B;以编写新规则。 默认情况下，首次启动规则编辑器时会打开规则编辑器用户界面的可视化编辑器。
+1. Select **[!UICONTROL 创建]**&#x200B;以编写新规则。 默认情况下，首次启动规则编辑器时会打开规则编辑器用户界面的可视化编辑器。
 
    ![规则编辑器UI](assets/rule-editor-ui.png)
 
@@ -453,7 +453,7 @@ AEM Forms会跟踪您上次用于编写规则的规则编辑器模式。 当您�
 
 1. 首先，根据用户为“婚姻状况”单选按钮选择的选项，编写规则以控制“配偶薪金”字段的可见性。
 
-   以创作模式打开贷款申请表单。 选择&#x200B;**婚姻状况**&#x200B;组件并选择![编辑 — 规则](assets/edit-rules.png)。 接下来，选择&#x200B;**[!UICONTROL 创建]**&#x200B;以启动规则编辑器。
+   以创作模式打开贷款申请表单。 Select **婚姻状况**&#x200B;组件并选择![edit-rules](assets/edit-rules.png)。 接下来，选择&#x200B;**[!UICONTROL 创建]**&#x200B;以启动规则编辑器。
 
    ![write-rules-visual-editor-1](assets/write-rules-visual-editor-1.png)
 
@@ -461,7 +461,7 @@ AEM Forms会跟踪您上次用于编写规则的规则编辑器模式。 当您�
 
    虽然不能更改或修改所选对象，但可以使用如下所示的规则下拉列表选择其他规则类型。 如果要在其他对象上创建规则，请选择“取消”以退出规则编辑器，然后从所需的表单对象中再次启动该编辑器。
 
-1. 选择&#x200B;**[!UICONTROL 选择状态]**&#x200B;下拉列表并选择&#x200B;**[!UICONTROL 等于]**。 出现&#x200B;**[!UICONTROL 输入字符串]**&#x200B;字段。
+1. Select **[!UICONTROL Select状态]**&#x200B;下拉列表并选择&#x200B;**[!UICONTROL 等于]**。 出现&#x200B;**[!UICONTROL 输入字符串]**&#x200B;字段。
 
    ![write-rules-visual-editor-2](assets/write-rules-visual-editor-2.png)
 
@@ -475,7 +475,7 @@ AEM Forms会跟踪您上次用于编写规则的规则编辑器模式。 当您�
 
    您已将条件定义为`When Marital Status is equal to Married`。 接下来，定义此条件为True时要执行的操作。
 
-1. 在Then语句中，从&#x200B;**[!UICONTROL 选择操作]**&#x200B;下拉列表中选择&#x200B;**[!UICONTROL 显示]**。
+1. 在Then语句中，从&#x200B;**[!UICONTROL Select操作]**&#x200B;下拉列表中选择&#x200B;**[!UICONTROL 显示]**。
 
    ![write-rules-visual-editor-5](assets/write-rules-visual-editor-5.png)
 
@@ -503,7 +503,7 @@ AEM Forms会跟踪您上次用于编写规则的规则编辑器模式。 当您�
 
    在创作模式下，选择&#x200B;**[!UICONTROL 贷款资格]**&#x200B;字段并选择![编辑规则](assets/edit-rules.png)。 接下来，选择&#x200B;**[!UICONTROL 创建]**&#x200B;以启动规则编辑器。
 
-1. 从规则下拉列表中选择&#x200B;**[!UICONTROL 设置规则值]**。
+1. Select **[!UICONTROL 从规则下拉列表中设置]**&#x200B;规则值。
 
    ![write-rules-visual-editor-10](assets/write-rules-visual-editor-10.png)
 
@@ -513,11 +513,11 @@ AEM Forms会跟踪您上次用于编写规则的规则编辑器模式。 当您�
 
 1. 在表达式字段中：
 
-   * 从Forms的“对象”选项卡中，选择或拖放第一个&#x200B;**放置对象中的** Salary **字段，或选择此处**&#x200B;字段。
+   * Select或从Forms对象选项卡拖放第一个&#x200B;**放置对象中的** Salary **字段或选择此处**&#x200B;字段。
 
-   * 从&#x200B;**选择运算符**&#x200B;字段中选择&#x200B;**加号**。
+   * **Select Operator**&#x200B;字段中的Select **Plus**。
 
-   * 从Forms的“对象”选项卡中选择或拖放另一个&#x200B;**拖放对象中的** Berphor Salary **字段，或选择此处**&#x200B;字段。
+   * Select或从Forms“对象”选项卡拖放另一个&#x200B;**放置对象或选择此处**&#x200B;字段中的&#x200B;**Warbant Salary**&#x200B;字段。
 
    ![write-rules-visual-editor-12](assets/write-rules-visual-editor-12.png)
 
@@ -531,21 +531,21 @@ AEM Forms会跟踪您上次用于编写规则的规则编辑器模式。 当您�
 
    >[!NOTE]
    >
-   >您可以从“选择选项”字段中使用组件、函数、数学表达式和属性值来创建复杂表达式。
+   >您可以使用Select选项字段中的组件、函数、数学表达式和属性值来创建复杂表达式。
 
    接下来，创建一个条件，当该条件返回True时，表达式将执行。
 
-1. 选择&#x200B;**添加条件**&#x200B;以添加When语句。
+1. Select **添加条件**&#x200B;以添加When语句。
 
    ![write-rules-visual-editor-15](assets/write-rules-visual-editor-15.png)
 
    在When语句中：
 
-   * 从Forms对象选项卡中选择或拖放第一个&#x200B;**放置对象中的**&#x200B;婚姻状况&#x200B;**字段，或选择此处**&#x200B;字段。
+   * Select或从Forms对象选项卡拖放第一个&#x200B;**放置对象或选择此处**&#x200B;字段中的&#x200B;**婚姻状况**&#x200B;字段。
 
-   * 从&#x200B;**Select Operator**&#x200B;字段中选择i **等于**。
+   * 从&#x200B;**Select运算符**&#x200B;字段中，Select i **等于**。
 
-   * 在其他&#x200B;**放置对象中选择String或选择此处**&#x200B;字段，并在&#x200B;**输入字符串**&#x200B;字段中指定&#x200B;**已婚**。
+   * 其他&#x200B;**Drop对象中的Select String或选择此处**&#x200B;字段，并在&#x200B;**输入字符串**&#x200B;字段中指定&#x200B;**已婚**。
 
    规则编辑器中的结果如下所示。  ![write-rules-visual-editor-16](assets/write-rules-visual-editor-16.png)
 
@@ -770,7 +770,7 @@ var c = {
 * **重新排序**：您创建的任何新规则都栈叠在规则列表的底部。 规则将从上到下执行。 顶部的规则首先运行，然后是相同类型的其他规则。 例如，如果您分别从顶部开始在第一个、第二个、第三个和第四个位置具有When、Show、Enable和When规则，则顶部的When规则将首先执行，然后是第四个位置的When规则。 然后，将执行显示和启用规则。
 您可以通过点按![排序规则](assets/sort-rules.png)来更改规则的顺序，也可以将其拖放到列表中的所需顺序。
 
-* **编辑**：要编辑规则，请选中规则标题旁边的复选框。 将显示用于编辑和删除规则的其他选项。 选择&#x200B;**编辑**&#x200B;以在可视或代码编辑器模式下在规则编辑器中打开选定的规则，具体取决于用于创建规则的模式。
+* **编辑**：要编辑规则，请选中规则标题旁边的复选框。 将显示用于编辑和删除规则的其他选项。 Select **编辑**，以在可视或代码编辑器模式下在规则编辑器中打开选定的规则，具体取决于用于创建规则的模式。
 
 * **删除**：要删除规则，请选择该规则并选择&#x200B;**删除**。
 
@@ -784,17 +784,17 @@ var c = {
 
 要复制粘贴规则，请执行以下操作：
 
-1. 选择要从中复制规则的表单对象，然后在组件工具栏中选择![editrule](assets/editrule.png)。 此时将显示规则编辑器用户界面，其中选定了表单对象，并显示现有规则。
+1. Select要从中复制规则的表单对象，然后在组件工具栏中选择![editrule](assets/editrule.png)。 此时将显示规则编辑器用户界面，其中选定了表单对象，并显示现有规则。
 
    ![复制规则](assets/copyrule.png)
 
    有关管理现有规则的信息，请参阅[管理规则](#manage-rules)。
 
-1. 选中规则标题旁边的复选框。 此时会显示用于管理规则的其他选项。 选择&#x200B;**复制**。
+1. Select规则标题旁边的复选框。 此时会显示用于管理规则的其他选项。 选择&#x200B;**复制**。
 
    ![复制规则2](assets/copyrule2.png)
 
-1. 选择要将规则粘贴到的其他表单对象，然后选择&#x200B;**粘贴**。 此外，您可以编辑规则以对其进行更改。
+1. Select要粘贴规则的另一个表单对象，然后选择&#x200B;**粘贴**。 此外，您可以编辑规则以对其进行更改。
 
    >[!NOTE]
    >
@@ -810,7 +810,7 @@ var c = {
 
 ![complexexpression](assets/complexexpression.png)
 
-您还可以拖放规则中的条件以进行编辑。 选择并将鼠标悬停在条件前面的句柄（![句柄](assets/handle.png)）上。 指针变为手形符号后（如下所示），将条件拖放到规则中的任意位置。 规则结构会发生变化。
+您还可以拖放规则中的条件以进行编辑。 Select并将鼠标悬停在条件之前的句柄（![句柄](assets/handle.png)）上。 指针变为手形符号后（如下所示），将条件拖放到规则中的任意位置。 规则结构会发生变化。
 
 ![拖放](assets/drag-and-drop.png)
 
