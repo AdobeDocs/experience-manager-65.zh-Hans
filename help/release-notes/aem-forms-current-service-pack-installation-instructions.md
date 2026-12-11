@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: ed215ea94e2db8589da7734dd4533fb0e55043d4
+source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
 workflow-type: tm+mt
-source-wordcount: '2293'
-ht-degree: 86%
+source-wordcount: '2296'
+ht-degree: 56%
 ---
 # AEM 6.5 Forms 服务包安装说明 {#aem-form-patch-installation-instructions}
 
@@ -35,23 +35,23 @@ ht-degree: 86%
 | 版本 | 6.5.25.0 |
 | 类型 | 服务包发行 |
 | 日期 | 2026年6月10日 |
-| 下载 URL | [最新 AEM Forms 版本](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans) |
+| 下载 URL | [最新 AEM Forms 版本](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html) |
 
 >[!NOTE]
 >
->请参阅最新的 [AEM 服务包发行说明](https://experienceleague.adobe.com/docs/experience-manager-65/release-notes/release-notes.html?lang=zh-Hans)，获取已修复问题的完整列表。
+>请参阅最新的 [AEM 服务包发行说明](/help/release-notes/release-notes.md)，获取已修复问题的完整列表。
 
 ## Experience Manager Forms 6.5 包含的功能
 
-Adobe Experience Manager（AEM）Forms 服务包包含了新的和升级的功能，例如客户重点请求的增强功能，以及性能、稳定性和安全性改进。 AEM Forms 会定期发布服务包，以提供最新的功能和改进。 根据您的技术栈，选择以下路径之一，以在您的环境中下载并安装服务包：
+Adobe Experience Manager (AEM) Forms Service Pack包括新的和升级的功能，例如性能、稳定性和安全性改进。 AEM Forms定期发布Service Pack以提供最新功能和改进。 根据您的技术栈栈，选择以下路径之一下载服务包并在您的环境中安装：
 
-* [在 JEE 环境下的 AEM Form 下载并安装服务包](#download-and-install-for-jee-service-pack)
-* [在 OSGi 环境下的 AEM Form 下载并安装服务包](#download-and-install-for-osgi-service-pack)
+* [在JEE上下载并安装AEM Forms Service Pack](#download-and-install-for-jee-service-pack)
+* [在OSGi上下载并安装AEM Forms Service Pack](#download-and-install-for-osgi-service-pack)
 
 >[!NOTE]
 >
-> * Adobe 会在每发布六个服务包时发布完整安装程序。 AEM 6.5 Forms 服务包 18（6.5.18.0）是最新的 JEE 完整安装程序。 完整安装程序支持新平台，而常规服务包安装程序则包含新功能、错误修复和常规改进。 如果您计划在 JEE 环境下的 AEM 6.5 Forms 执行全新安装或使用最新的软件，Adobe 建议使用 2023 年 8 月 31 日发布的 JEE 上的 AEM 6.5.18.0 Forms 完整安装程序，而不是使用 2019 年 4 月 8 日发布的 AEM 6.5 Forms 安装程序或 2022 年 3 月 3 日发布的 AEM 6.5.12.0 Forms 安装程序。 在使用完整安装程序后，请安装最新的服务包。
-> * [AEM 6.5 QuickStart](https://experienceleague.adobe.com/docs/experience-manager-65/deploying/deploying/deploy.html?lang=zh-Hans) 中提供的 AEM Forms 功能（如自适应表单）仅供探索和评估使用。 必须获得 AEM Forms 的有效许可证才能用于生产。
+> * Adobe 会在每发布六个服务包时发布完整安装程序。 AEM 6.5 Forms 服务包 18（6.5.18.0）是最新的 JEE 完整安装程序。 完整安装程序支持新平台，而常规Service Pack安装程序包括新增功能、错误修复和常规改进。 对于全新安装或要使用JEE上AEM 6.5 Forms的最新软件，Adobe建议使用JEE上的AEM 6.5.18.0 Forms完整安装程序，而不是旧版本。 在使用完整安装程序后，请安装最新的服务包。
+> * [AEM 6.5 QuickStart](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65/content/implementing/deploying/deploying/deploy)中提供的AEM Forms功能（如自适应Forms）仅供评估之用。 必须获得 AEM Forms 的有效许可证才能用于生产。
 
 <!--
 
@@ -64,7 +64,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 -->
 
-## 在 JEE 环境下的 AEM Form 下载并安装服务包 {#download-and-install-for-jee-service-pack}
+## 下载并安装JEE上的AEM Forms Service Pack {#download-and-install-for-jee-service-pack}
 
 <!--
 ![JEE Installation](/help/forms/using/assets/jeeinstallation.png)
@@ -72,23 +72,23 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. 备份现有环境
 
-1. 备份您的 [CRX 存储库、数据库架构和 GDS（全局文档存储）](https://experienceleague.adobe.com/docs/experience-manager-65/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data.html?lang=zh-Hans)。
+1. 备份[Adobe CRX存储库、数据库架构和GDS（全局文档存储）](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)。
 1. 备份 *AEM_forms_root*>/deploy 文件夹。
 
 >[!NOTE]
 >
-> 在运行 AEM 服务包安装程序之前，请确保您对 AEM 安装目录具有写入权限。
+> 在运行AEM Service Pack安装程序之前，请确保您对AEM安装目录具有写访问权限。
 
 +++
 
 +++&#x200B;2. 下载所需的软件
 
-* [AEM Forms on JEE Service Pack](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)
+* [AEM Forms on JEE Service Pack](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)
 
 * [片段Servlet](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Ffeaturepack%2Forg.apache.felix.http.servlet-api-1.2.0_fragment_full.jar)
 
-* [AEM Service Pack](https://experienceleague.adobe.com/docs/experience-manager-65/release-notes/release-notes.html?lang=zh-Hans)
-* [Forms 附加组件包](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)
+* [AEM Service Pack](/help/release-notes/release-notes.md)
+* [Forms 附加组件包](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)
 
 
 +++
@@ -99,7 +99,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 >[!NOTE]
 >
-> 请务必安装该可再发行组件包，即使系统中已存在旧版本，也需安装以确保最新版本的可用性。
+> 为确保最新版本的可用性，请安装Redistributable，即使安装了以前的版本也是如此。
 
 +++
 
@@ -115,18 +115,18 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      * （Windows 64 位）`Windows_64Bit`\ `Disk1\InstData\VM`
 
    * **Linux®**
-     导航到相应的目录，然后从Shell中键入`./aem65_cfp_install.bin`。
+     导航到相应的目录，并从Shell类型`./aem65_cfp_install.bin`中导航。
 
      * （Linux®）`Linux/Disk1/InstData/NoVM`
 
    这会启动安装向导，引导您完成安装。
 
 1. 在“Introduction”面板上，单击 **[!UICONTROL Next]**。
-1. 在&#x200B;**选择安装文件夹**&#x200B;屏幕上，确认默认显示的位置是否正确匹配您现有的安装，或单击&#x200B;**[!UICONTROL 浏览]**&#x200B;选择 AEM Forms 安装的替代文件夹，然后单击&#x200B;**[!UICONTROL 下一步]**。
+1. 在&#x200B;**选择安装文件夹**&#x200B;屏幕上，验证显示的默认位置对于您的现有安装是否正确，或者单击&#x200B;**[!UICONTROL 浏览]**&#x200B;以选择安装AEM Forms的替代文件夹，然后单击&#x200B;**[!UICONTROL 下一步]**。
 1. 阅读服务包摘要信息，然后单击&#x200B;**[!UICONTROL 下一步]**。
 1. 阅读“Pre-Installation Summary”信息，然后单击 **[!UICONTROL Install]**。
 1. 安装完成后，单击 **[!UICONTROL Next]** 以将快速修补程序更新应用到已安装的文件。
-1. **[仅适用于 Windows]：**&#x200B;执行以下步骤之一：
+1. **[仅适用于Windows]：**&#x200B;执行以下步骤之一：
 
    * 在单击&#x200B;**[!UICONTROL 完成]**&#x200B;之前，取消选择&#x200B;**启动配置管理器**&#x200B;选项。 使用 `[aem-forms root]\configurationManager\bin` 中的 **ConfigurationManager.bat** 文件运行&#x200B;**配置管理器**。
 
@@ -136,13 +136,13 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* 更新或替换 **ConfigurationManager.bat** 文件可以避免手动更新 .lax 文件。
 
-1. **[仅适用于基于 Unix 的系统]：**&#x200B;**启动配置管理器**&#x200B;复选框默认已选中。 单击&#x200B;**[!UICONTROL 完成]**&#x200B;可立即运行配置管理器，或者如果希望稍后再运行&#x200B;**配置管理器**，请在单击&#x200B;**[!UICONTROL 完成]**&#x200B;之前取消选中&#x200B;**启动配置管理器**&#x200B;选项。 您也可以稍后通过运行 `[AEM_forms_root]/configurationManager/bin` 目录下的相应脚本来启动&#x200B;**配置管理器**。
+1. **[仅基于Unix]：**&#x200B;默认情况下，系统选中&#x200B;**启动配置管理器**&#x200B;复选框。 单击&#x200B;**[!UICONTROL 完成]**&#x200B;可立即运行配置管理器，或者如果希望稍后再运行&#x200B;**配置管理器**，请在单击&#x200B;**[!UICONTROL 完成]**&#x200B;之前取消选中&#x200B;**启动配置管理器**&#x200B;选项。 您也可以稍后通过运行 `[AEM_forms_root]/configurationManager/bin` 目录下的相应脚本来启动&#x200B;**配置管理器**。
 
-1. 根据您所使用的应用程序服务器，选择以下文档之一，并按&#x200B;*配置和部署 AEM Forms* 部分的说明进行操作。
+1. 根据您的应用程序服务器，选择以下文档之一，然后按照&#x200B;*配置和部署AEM Forms*&#x200B;部分中的说明操作。
 
-   * [安装和部署AEM forms for JBoss®](https://www.adobe.com/go/learn_aemforms_installJBoss_65_cn)
-   * [安装和部署AEM forms for WebSphere®](https://www.adobe.com/go/learn_aemforms_installWebSphere_65_cn)
-   * [安装和部署AEM Forms for WebLogic](https://www.adobe.com/go/learn_aemforms_installWebLogic_65_cn)
+   * [安装和部署AEM forms for JBoss®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-jboss.pdf)
+   * [安装和部署AEM forms for WebSphere®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-websphere.pdf)
+   * [安装和部署AEM Forms for WebLogic](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-weblogic.pdf)
    * [安装和部署AEM forms for JBoss®聚类](https://helpx.adobe.com/cn/content/dam/help/en/experience-manager/6-5/forms/pdf/install-cluster-jboss.pdf)
    * [安装和部署AEM forms for WebSphere®群集](https://helpx.adobe.com/cn/content/dam/help/en/experience-manager/6-5/forms/pdf/install-cluster-websphere.pdf)
    * [安装和部署AEM Forms for WebLogic群集](https://helpx.adobe.com/cn/content/dam/help/en/experience-manager/6-5/forms/pdf/install-cluster-weblogic.pdf)
@@ -150,9 +150,9 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 >[!NOTE]
 >
->* 安装完 JEE 上的 AEM Forms 服务包后，必须在重启应用程序服务器之前，从 `crx-repository\install` 文件夹中移除 Forms 附加组件包。 从[软件分发门户](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)下载最新的 Forms 附加组件包。
->* 建议使用 “Ctrl + C” 命令重新启动 SDK。 如果使用其他方式（例如停止 Java 进程）重新启动 AEM SDK，则可能会导致 AEM 开发环境出现不一致情况。
->* 对于[用于缓解 JEE 上的 AEM Forms 中 Spring Framework 漏洞的热修复补丁](/help/release-notes/aem-forms-hotfix.md)，在群集环境中部署时，必须确保定位器使用 JDK 17 启动。
+>* 在JEE Service Pack上安装AEM Forms后，需要先从`crx-repository\install`文件夹中删除Forms附加组件包，然后再重新启动appserver。 从[软件分发门户](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)下载最新的 Forms 附加组件包。
+>* 建议使用“Ctrl + C”命令停止SDK。 使用替代方法重新启动AEM SDK，例如，停止Java进程，会导致AEM开发环境不一致。
+>* 对于用于缓解JEE上AEM Forms的Spring Framework漏洞的[修补程序](/help/release-notes/aem-forms-hotfix.md)，在群集环境中部署时，确保使用JDK 17启动定位器至关重要。
 
 ### 解决WebLogic拓扑验证失败的问题 {#weblogic-topology-validation}
 
@@ -182,7 +182,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 3. 打开网页控制台捆绑包。 默认 URL 为 `http://[Server]:[Port]/system/console/bundles`。
 
-4. 单击“安装/更新”。 选择已下载的片段 `org.apache.felix.http.servlet-api-1.2.0_fragment_full.jar`。 点击&#x200B;**安装**&#x200B;或&#x200B;**更新**。 等待应用程序服务器稳定
+4. 单击“安装/更新”。 选择已下载的片段 `org.apache.felix.http.servlet-api-1.2.0_fragment_full.jar`。 点击&#x200B;**安装**&#x200B;或&#x200B;**更新**。 要稳定应用程序服务器，请稍候。
 
 5. 停止应用程序服务器。
 
@@ -192,18 +192,18 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 1. 如果实例处于更新模式（即由早期版本升级而来），请在安装前先重启该实例。 如果实例已长时间运行，Adobe 建议先重启。
 1. 在安装之前，请为您的 [!DNL Experience Manager] 实例创建快照或执行一次全新的备份。
-1. 从[软件分发](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)下载服务包。<!-- UPDATE FOR EACH NEW RELEASE -->
-1. 打开包管理器，然后选择&#x200B;**[!UICONTROL 上传包]**&#x200B;以上传该包。 如需了解更多信息，请参阅[包管理器](/help/sites-administering/package-manager.md)。
+1. 从[软件分发](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)下载服务包。<!-- UPDATE FOR EACH NEW RELEASE -->
+1. 打开包管理器，然后选择&#x200B;**[!UICONTROL 上传包]**&#x200B;以上传该包。 若要了解详细信息，请参阅[包管理器](/help/sites-administering/package-manager.md)。
 1. 选择该包，然后选择&#x200B;**[!UICONTROL 安装]**。
 
 **自动安装**
 
-您可以通过以下两种方式之一自动安装 [!DNL ExperienceManager] 服务包。<!--       UPDATE FOR EACH NEW RELEASE -->
+可以使用两种不同的方法自动安装[!DNL ExperienceManager] Service Pack。<!--       UPDATE FOR EACH NEW RELEASE -->
 
 * 当服务器在线时，将包放入 `../crx-quickstart/install` 文件夹中。
 该包会自动安装。
 
-* 使用[包管理器的 HTTP API](https://experienceleague.adobe.com/docs/experience-manager-65/administering/contentmanagement/package-manager.html?lang=zh-Hans)。 请使用 `cmd=install&recursive=true` 以便安装嵌套的包。
+* 使用[包管理器的 HTTP API](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。 请使用 `cmd=install&recursive=true` 以便安装嵌套的包。
 
   >[!NOTE]
   >
@@ -211,10 +211,10 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
   **验证安装**
 
-  要了解与此版本兼容的已经过认证的平台，请参阅[技术要求](/help/sites-deploying/technical-requirements.md)。
+  要了解经认证可与此版本配合使用的平台，请参阅[技术要求](/help/sites-deploying/technical-requirements.md)。
 
   1. 在[!UICONTROL 已安装的产品]下，产品信息页面（`/system/console/productinfo`）会显示更新后的版本字符串 `Adobe Experience Manager (spversion)`。<!-- UPDATE FOR EACH NEW RELEASE -->
-  1. 在 OSGi 控制台中，所有 OSGi 捆绑包均应处于&#x200B;**[!UICONTROL 活跃]**&#x200B;或&#x200B;**[!UICONTROL 片段]**&#x200B;状态（使用网页控制台：`/system/console/bundles`）。
+  1. 在OSGi控制台中，所有OSGi包均为&#x200B;**[!UICONTROL 活动]**&#x200B;或&#x200B;**[!UICONTROL 片段]**（使用Web控制台： `/system/console/bundles`）。
   1. OSGi 捆绑包 `org.apache.jackrabbit.oak-core` 的版本应为 1.22.14 或更高版本（使用网页控制台：`/system/console/bundles`）。
 
 +++
@@ -222,13 +222,13 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 +++&#x200B;7. 安装AEM Experience Manager Forms附加组件包
 
 1. 请确保已安装相应的 [!DNL Experience Manager] 服务包。
-1. 下载适用于您的操作系统的 [AEM Forms 版本](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)中列出的相应 Forms 附加组件包。
-1. 按照[安装 AEM Forms 附加组件包](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)中的所述安装 Forms 附加组件包。
-1. 如果您在 Experience Manager 6.5 Forms 中使用书信，请安装[最新的 AEMFD 兼容包](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)。
+1. 下载适用于您的操作系统的 [AEM Forms 版本](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)中列出的相应 Forms 附加组件包。
+1. 按照[安装 AEM Forms 附加组件包](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)中的所述安装 Forms 附加组件包。
+1. 如果您在 Experience Manager 6.5 Forms 中使用书信，请安装[最新的 AEMFD 兼容包](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)。
 
 +++
 
-## 在 OSGi 环境下的 AEM Form 下载并安装服务包 {#download-and-install-for-osgi-service-pack}
+## 在OSGi上下载并安装AEM Forms Service Pack {#download-and-install-for-osgi-service-pack}
 
 
 <!--
@@ -237,7 +237,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. 备份现有环境
 
-1. 备份您的 [CRX 存储库和数据库架构](https://experienceleague.adobe.com/docs/experience-manager-65/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data.html?lang=zh-Hans)。
+1. 备份[Adobe CRX存储库和数据库架构](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)。
 
 >[!NOTE]
 >
@@ -247,8 +247,8 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;2. 下载所需的软件
 
-* [AEM Service Pack](https://experienceleague.adobe.com/docs/experience-manager-65/release-notes/release-notes.html?lang=zh-Hans)
-* [Forms 附加组件包](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)
+* [AEM Service Pack](/help/release-notes/release-notes.md)
+* [Forms 附加组件包](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)
 
 +++
 
@@ -259,7 +259,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 >[!NOTE]
 >
 >
-> 请务必安装该可再发行组件包，即使系统中已存在旧版本，也需安装以确保最新版本的可用性。
+> 为确保最新版本的可用性，请安装Redistributable，即使安装了以前的版本也是如此。
 
 +++
 
@@ -267,16 +267,16 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 1. 如果实例处于更新模式（即由早期版本升级而来），请在安装前先重启该实例。 如果实例已长时间运行，Adobe 建议先重启。
 1. 在安装之前，请为您的 [!DNL Experience Manager] 实例创建快照或执行一次全新的备份。
-1. 从[软件分发](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)下载服务包。<!-- UPDATE FOR EACH NEW RELEASE -->
-1. 打开包管理器，然后选择&#x200B;**[!UICONTROL 上传包]**&#x200B;以上传该包。 如需了解更多信息，请参阅[包管理器](/help/sites-administering/package-manager.md)。
+1. 从[软件分发](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)下载服务包。<!-- UPDATE FOR EACH NEW RELEASE -->
+1. 打开包管理器，然后选择&#x200B;**[!UICONTROL 上传包]**&#x200B;以上传该包。 若要了解详细信息，请参阅[包管理器](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。
 1. 选择该包，然后选择&#x200B;**[!UICONTROL 安装]**。
 
 **自动安装**
 
-您可以通过以下两种方式之一自动安装 [!DNL Experience Manager] 服务包。<!--  UPDATE FOR EACH NEW RELEASE -->
+可以使用两种不同的方法自动安装[!DNL Experience Manager] Service Pack。<!--  UPDATE FOR EACH NEW RELEASE -->
 
 * 当服务器在线时，将包放入 `../crx-quickstart/install` 文件夹中。 该包会自动安装。
-* 使用[包管理器的 HTTP API](https://experienceleague.adobe.com/docs/experience-manager-65/administering/contentmanagement/package-manager.html?lang=zh-Hans)。 请使用 `cmd=install&recursive=true` 以便安装嵌套的包。
+* 使用[包管理器的 HTTP API](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。 请使用 `cmd=install&recursive=true` 以便安装嵌套的包。
 
   >[!NOTE]
   >
@@ -284,7 +284,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
   **验证安装**
 
-  要了解与此版本兼容的已经过认证的平台，请参阅[技术要求](/help/sites-deploying/technical-requirements.md)。
+  要了解经认证可与此版本配合使用的平台，请参阅[技术要求](/help/sites-deploying/technical-requirements.md)。
 
   1. 在[!UICONTROL 已安装的产品]下，产品信息页面（`/system/console/productinfo`）会显示更新后的版本字符串 `Adobe Experience Manager (spversion)`。<!-- UPDATE FOR EACH NEW RELEASE -->
 
@@ -297,16 +297,16 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 +++&#x200B;5. 安装Adobe Experience Manager Forms (AEM)附加组件包
 
 1. 请确保已安装相应的 [!DNL Experience Manager] 服务包。
-1. 下载适用于您的操作系统的 [AEM Forms 版本](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)中列出的相应 Forms 附加组件包。
-1. 按照[安装 AEM Forms 附加组件包](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)中的所述安装 Forms 附加组件包。
-1. 如果您在 Experience Manager 6.5 Forms 中使用书信，请安装[最新的 AEMFD 兼容包](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans)。
+1. 下载适用于您的操作系统的 [AEM Forms 版本](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)中列出的相应 Forms 附加组件包。
+1. 按照[安装 AEM Forms 附加组件包](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)中的所述安装 Forms 附加组件包。
+1. 如果您在 Experience Manager 6.5 Forms 中使用书信，请安装[最新的 AEMFD 兼容包](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)。
 
 +++
 
 ## 疑难解答
 
-* 如果在安装服务包过程中&#x200B;**包管理器 UI 对话框**&#x200B;意外退出，请等待错误日志稳定后再访问部署。 在确认安装成功之前，请先等待与卸载更新程序捆绑包相关的特定日志出现。 通常，该问题会在 Safari 浏览器中出现，但也可能会在其他浏览器中间歇出现。
+* 如果在安装Service Pack期间退出包管理器UI **上的**&#x200B;对话框，要访问部署，请等待错误日志稳定下来。 等待与卸载更新程序捆绑包相关的特定日志，然后确认安装成功。 通常，该问题会在 Safari 浏览器中出现，但也可能会在其他浏览器中间歇出现。
 
-* 安装完成后，请检查监控日志（error.log），确认是否还有活动。 请等待几分钟，直到日志中不再有任何活动。 重启 AEM 实例。
+* 安装完成后，请检查监控日志（error.log），确认是否还有活动。 等待几分钟，直到日志中没有活动。 重启 AEM 实例。
 
 * 如果在安装 AEM Forms 6.5.15.0 或更高版本的服务包后遇到&#x200B;**服务不可用错误**，请[安装 Servlet 片段和捆绑包](/help/forms/using/aem-service-pack-installation-solution.md)以修复该错误。
