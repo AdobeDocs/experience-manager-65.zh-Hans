@@ -23,10 +23,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 0619d81cc1270ec91062fc1f4e4ca0a59a388cfc
+source-git-commit: d54bbb093ae561356a73044f9e6fa8e2f8caf6f1
 workflow-type: tm+mt
-source-wordcount: '8294'
-ht-degree: 13%
+source-wordcount: '8287'
+ht-degree: 12%
 ---
 # [!DNL Adobe Experience Manager]6.5 最新服务包发行说明 {#aem-service-pack-release-notes}
 
@@ -144,7 +144,7 @@ Service Pack 26的主要功能亮点包括：
 
 * 对于内容片段编辑器中的每个多字段引用，会立即显示编辑内容片段按钮。 以前，按钮会一直保持隐藏状态，直到作者保存父片段，并且在打开路径浏览器后没有任何反应。 编辑器现在在首次渲染时构建操作列表，因此作者无需额外步骤即可打开引用的片段。 (SITES-43733)
 
-* 在“创建内容片段”对话框占位符中，中文、日语和韩语字符不再以斜体显示。 以前，斜体样式应用于&#x200B;**Assets** > **文件**&#x200B;下的CJK字符，这会使文本难以阅读。 更新的样式跳过了CJK语言的斜体。 (SITES-43548)
+* 在“创建内容片段”对话框中，中文、日语和韩语字符不再以斜体显示。 以前，斜体样式应用于&#x200B;**Assets** > **文件**&#x200B;下的CJK字符，这会使文本难以阅读。 更新的样式跳过了CJK语言的斜体。 (SITES-43548)
 * 在Granite UI更新后，内容片段编辑器正确验证字段。 最近的Granite UI更改导致回归，因此编辑器客户端库不再与新的验证行为匹配。 经过调整的库和测试可解决不匹配。 (SITES-46650)
 
 
@@ -224,7 +224,7 @@ Service Pack 26的主要功能亮点包括：
 
 * 现在，**工具** > **操作**&#x200B;下的运行状况报告页面上的字符串将以用户的语言显示。 以前，资源搜索路径、维护、复制队列、日志错误、活动包和请求性能消息仍使用英文。 更新的i18n资源提供了翻译，而回退文件可使字符串保持可用。 (NPR-44279)
 
-* 错误消息“选中“手动添加”选项时忽略“JSON路径”的设置”现在以用户的语言显示在&#x200B;**工具** > **Assets** > **元数据架构**&#x200B;控制台中。 以前，在作者添加下拉元素、选择通过JSON路径添加并切换为手动添加后，消息保持英语。 更新的资源提供翻译。 (ASSETS-31575)
+* 错误消息“选中“手动添加”选项时忽略“JSON路径”的设置”现在以用户的语言显示在&#x200B;**工具** > **Assets** > **元数据架构**&#x200B;控制台窗口中。 以前，在作者添加下拉元素、选择通过JSON路径添加并切换为手动添加后，消息保持英语。 更新的资源提供翻译。 (ASSETS-31575)
 * **Assets** > **管理**&#x200B;标记中的“提升”字符串现在以用户的语言显示。 以前，当您选择“提升”后将鼠标悬停在智能标记上时，字符串仍为英文。 更新的资源在所有区域设置中提供翻译。 (ASSETS-36070)
 * 添加按钮标签不再与&#x200B;**文件夹属性** > **资产贡献**&#x200B;中的按钮重叠。 以前，在创建具有“资产贡献”设置的文件夹后，文本与德语、意大利语和巴西葡萄牙语界面中的按钮冲突。 更新的样式为翻译时间较长的标签提供了足够的空间。 (ASSETS-36746)
 * Assets列表视图中的列标题现在在日语界面中水平显示。 以前，标题垂直显示在&#x200B;**Assets** > **文件**&#x200B;下的列表视图中，以及内容片段编辑器的卡片视图中。 更新的`cq-dam-content`包更正文本方向。(ASSETS-43105)
@@ -240,7 +240,7 @@ Service Pack 26的主要功能亮点包括：
 * 在&#x200B;**工具** > **操作** > **诊断**&#x200B;下的用户同步诊断工具中的字符串现在以用户的语言显示。 以前，该工具在本地化界面中显示英语文本。 更新的`com.adobe.granite.platform.i18n`包提供翻译。 (NPR-44481)
 * 配置流现在以用户的语言显示用户友好的错误消息。 以前，AEM配置页面中的故障会产生技术文本或未翻译文本。 更新的`com.adobe.granite.ui.content`包处理错误并提供本地化的消息。 (NPR-44840)
 * 更改&#x200B;**安全性** > **组**&#x200B;中已删除组的属性时显示的错误消息现在以用户的语言显示。 以前，本地化界面的消息仍为英文。 更新的`com.adobe.granite.security.content`包提供翻译。 (NPR-44841)
-* 错误消息“将更改保存到组时发生错误！” 现在在&#x200B;**安全** > **组** > **编辑组**&#x200B;控制台中以用户的语言显示。 以前，对于本地化的界面，消息以英语保留。 更新的`com.adobe.granite.security.content`包提供翻译。 (NPR-44842)
+* 错误消息“将更改保存到组时发生错误！” 现在在&#x200B;**安全** > **组** > **编辑组**&#x200B;控制台窗口中以用户的语言显示。 以前，对于本地化的界面，消息以英语保留。 更新的`com.adobe.granite.security.content`包提供翻译。 (NPR-44842)
 * 中文、日文和韩文字符不再以斜体显示在收件箱图标错误消息中。 以前，斜体样式会扭曲字符并使文本更难以阅读。 更新的`com.adobe.granite.ui.coralui3`包将删除这些语言的样式。 (NPR-44843)
 * **操作** > **监控**&#x200B;中的数字现在遵循用户的区域设置格式。 以前，无论界面语言如何，页面都会以固定格式显示数字。 更新的`com.adobe.granite.monitoring.dashboard`包应用正确的分隔符和格式。 (NPR-44844)
 * “Explain查询”选项卡现在显示“Query Builder Debugger工具”。 用户语言的链接。 以前，在本地化的界面中缺少链接文本，因为字符串未外部化。 更新的`com.adobe.granite.monitoring.dashboard`包将还原它。 (NPR-44845)
@@ -298,7 +298,7 @@ Service Pack 26的主要功能亮点包括：
 
 #### 工作流扩展 {#sites-workflow-extensions-6526}
 
-查看有效负载现在为管理发布启动多个页面的工作流打开Touch UI包编辑器。 以前，该操作会打开已弃用的经典UI包编辑器，即使作者在触屏UI中启动了该工作流也是如此。 作者现在无需离开触屏UI即可检查有效负载。 (SITES-40928)
+查看有效负载现在为管理发布启动多个页面的工作流打开Touch UI包编辑器。 以前，该操作会打开已弃用的经典UI包编辑器，即使作者在触屏UI中启动了该工作流也是如此。 作者现在会在触屏UI界面中检查有效负载。 (SITES-40928)
 
 
 ### [!DNL Assets] {#assets-6526}
@@ -325,7 +325,7 @@ Service Pack 26的主要功能亮点包括：
 * 增强： IBM Content Manager连接器现在支持IBM Content Manager 8.7，因为IBM已终止对版本8.5和8.6的支持。 (FORMS-6827)
 * 在Windows上，将某些可移植文档格式(PDF)文件转换为图像（如TIFF）时，ConvertPDF服务不再挂起。 (FORMS-25796)
 * 安全断言标记语言(SAML)身份验证现在使用来自上载的身份提供方(IdP)元数据的证书来验证断言签名。 当IdP证书更改并且元数据未更新时，身份验证失败。 (FORMS-24679)
-* 升级到AEM Forms Service Pack 6.5.24.0后，`server.log`和`error.log`不再填充`[XMLSecurity]`警告消息，例如“安全解析器工厂创建失败，创建的任何XML解析器都可能易受基于XML的攻击”。 消息每秒出现多次，即使在空闲服务器上也是如此，并且会快速占用磁盘空间。 (FORMS-23717)
+* 升级到AEM Forms Service Pack 6.5.24.0后，`server.log`和`error.log`不再填充`[XMLSecurity]`警告消息，例如“安全解析器工厂创建失败，XML解析器易受基于XML的攻击”。 消息每秒出现多次，即使在空闲服务器上也是如此，并且会快速占用磁盘空间。 (FORMS-23717)
 * JEE端的组件现在打包了Apache POI 5.4.0。 以前，某些捆绑包中仍包含Apache POI 3.17和3.9，在升级到AEM Forms Service Pack 6.5.24.0后，这两个版本会标记安全扫描。 (FORMS-23678)
 
 #### Forms Designer {#forms-designer-6526}
@@ -385,7 +385,7 @@ Service Pack 26的主要功能亮点包括：
 
 #### 平台{#foundation-platform-6526}
 
-* AEM登录页面页脚中的帮助链接现在会打开一个工作页面。 以前，该链接指向的marketing.adobe.com URL不再存在。 页脚配置现在使用[Adobe Experience Manager文档](https://experienceleague.adobe.com/zh-hans/docs/experience-manager) URL。 (NPR-44388)
+* AEM登录页面页脚中的帮助链接现在会打开一个工作页面。 以前，该链接指向的URL不再存在。 页脚配置现在使用[Adobe Experience Manager文档](https://experienceleague.adobe.com/zh-hans/docs/experience-manager) URL。 (NPR-44388)
 * 增强：AEM发送电子邮件时，某个客户请求使用Microsoft Graph API作为SMTP的替代方案。 该票证已解析为重复，因为另一个票证已实施图形API流。 带OAuth 2.0的SMTP仍然适用于需要离开SMTP基本身份验证的客户。 (GRANITE-57478)
 
 * 在&#x200B;**工具** > **常规** > **配置**&#x200B;浏览器中，“有效权限”对话框中的字符串现在正确对齐。 以前，在您选择文件夹、单击“属性”并单击“有效权限”后，系统会显示一个乱排的字符串。 更新后的布局规则可恢复对齐方式。 (CQ-4359166)
@@ -406,7 +406,7 @@ Select i18n词典对话框中的“Select根目录”字符串现在可完整显
 
 #### 翻译{#foundation-translation-6526}
 
-列表组件的样式选项现在以用户的语言显示。 以前，在作者将List组件添加到体验片段后，诸如块和网格之类的字符串在“样式”菜单中保留为英文。 更新后的资源可提供翻译，包括朝鲜语、简体中文和繁体中文界面。 (CQ-4349666)
+列表组件的样式选项现在以用户的语言显示。 以前，在作者将List组件添加到体验片段页面后，诸如块和网格之类的字符串在“样式”菜单中保留为英文。 更新后的资源可提供翻译，包括朝鲜语、简体中文和繁体中文界面。 (CQ-4349666)
 
 <!--
 #### User interface{#foundation-ui-6526}
@@ -434,7 +434,7 @@ Select i18n词典对话框中的“Select根目录”字符串现在可完整显
 
 ### 在 [!DNL Experience Manager] 6.5 上安装服务包{#install-service-pack}
 
-1. 如果实例处于更新模式（即由早期版本升级而来），请在安装前先重启该实例。 如果实例已长时间运行，Adobe 建议先重启。
+1. 如果实例处于更新模式（即由早期版本升级而来），请在安装前先重启该实例。 如果实例的当前正常运行时间较长，则Adobe建议重新启动。
 
 1. 在安装之前，请为您的 [!DNL Experience Manager] 实例创建快照或执行一次全新的备份。
 
@@ -483,7 +483,7 @@ Select i18n词典对话框中的“Select根目录”字符串现在可完整显
 
 使用 GraphQL 的客户必须安装[带有 GraphQL 索引包 1.1.1 的 Experience Manager 内容片段](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/featurepack/cfm-graphql-index-def-1.1.1.zip)。
 
-这使您可以根据使用的功能添加所需的索引定义。
+这使您能够根据使用的功能添加所需的索引定义。
 
 无法安装此包会导致GraphQL查询变慢或失败。
 
@@ -601,7 +601,7 @@ Adobe打算在生命周期结束公告之前保持这些旧端点可用。 Adobe
 * 用户可以重命名[!DNL Assets]中的文件夹并将嵌套文件夹发布到[!DNL Brand Portal]。 但是，在 [!DNL Brand Portal] 中，文件夹标题不会更新，直到重新发布根文件夹。
 
 * 安装[!DNL Experience Manager] 6.5.x.x期间出现以下错误和警告消息：
-  * 当在 [!DNL Experience Manager] 中使用 Target Standard API（IMS 身份验证）配置 Adobe Target 集成时，将体验片段导出到 Target 会导致创建错误的产品建议类型。 在 Target 中，系统不会创建类型为“体验片段”/来源为“Adobe Experience Manager”的产品建议，而是会创建多个类型为“HTML”/来源为“Adobe Target Classic”的产品建议。
+  * “当使用Adobe Target API（IMS身份验证）在[!DNL Experience Manager]中配置Target Standard集成时，将体验片段导出到Target会导致创建错误的选件类型。 Target将创建多个类型为“HTML”/源“Adobe Target旧版”的选件，而不是类型为“体验片段”/源“Adobe Experience Manager”。
   * `com.adobe.granite.maintenance.impl.TaskScheduler`：未在 `granite/operations/maintenance` 找到维护窗口。
   * 当在自适应表单中使用 SUM、MAX 和 MIN 等聚合函数时，服务器端验证失败（CQ-4274424）。
   * `com.adobe.granite.maintenance.impl.TaskScheduler`：未在 `granite/operations/maintenance` 找到维护窗口。
@@ -644,14 +644,14 @@ Adobe打算在生命周期结束公告之前保持这些旧端点可用。 Adobe
 
 * **WebLogic URL到PDF的转换失败。** 如修补程序135中所述，在WebLogic上，通过管理UI或API输入URL的HTML到PDF转换在AEM Forms JEE 6.5.26.0 (Service Pack 26)中失败。 错误为`ALC-PDG-052-018: Connection to host cannot be resolved (URL does not exist).`使用二进制HTML输入的转换不受影响。
 
-  该错误是由于URL可达性检查与WebLogic的HTTPS连接处理程序不兼容导致的。 这并不一定意味着URL无效。 请勿仅因为出现此错误而更改有效的URL。
+  URL可达性检查与WebLogic的HTTPS连接处理程序之间的不兼容性会导致错误。 这并不一定意味着URL无效。 请勿仅因为出现此错误而更改有效的URL。
 
   修补程序136中未包含用于将WebLogic URL转换为PDF的修补程序，该修补程序需要单独的修补程序。
 
 
-* 如修补程序135中所述，在IBM WebSphere上，通过AEM Forms Workbench中的“调用Web服务”活动加载Web服务描述语言(WSDL)文件可能会因AEM Forms JEE 6.5.26.0 (Service Pack 26)而失败。 相同的操作在JBoss上同样有效。 (FORMS-29972)
+* 如修补程序135中所述，在IBM WebSphere上，通过AEM Forms Workbench中的“调用Web服务”活动加载WSDL文件可能会因AEM Forms JEE 6.5.26.0 (Service Pack 26)而失败。 相同的操作在JBoss上同样有效。 (FORMS-29972)
 
-  **解决方法：**&#x200B;在承载AEM Forms JEE的WebSphere应用程序服务器上添加Java虚拟机(JVM)参数。 这是服务器端设置，而不是Workbench客户端设置。
+  **解决方法：**&#x200B;在承载AEM Forms JEE的WebSphere应用程序服务器上添加Java虚拟机(JVM)参数。 此设置是服务器端设置，而不是Workbench客户端设置。
 
   1. 为托管AEM Forms JEE的WebSphere应用程序服务器打开JVM配置。
   1. 将以下参数添加到服务器JVM参数。 保留现有参数。
