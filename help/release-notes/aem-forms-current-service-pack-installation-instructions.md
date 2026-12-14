@@ -36,7 +36,7 @@ ht-degree: 55%
 | 版本 | 6.5.25.0 |
 | 类型 | 服务包发行 |
 | 日期 | 2026年6月10日 |
-| 下载 URL | [最新 AEM Forms 版本](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html) |
+| 下载 URL | [最新 AEM Forms 版本](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hans) |
 
 >[!NOTE]
 >
@@ -73,7 +73,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. 备份现有环境
 
-1. 备份[Adobe CRX存储库、数据库架构和GDS（全局文档存储）](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)。
+1. 备份[Adobe CRX存储库、数据库架构和GDS（全局文档存储）](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)。
 1. 备份 *AEM_forms_root*>/deploy 文件夹。
 
 >[!NOTE]
@@ -204,7 +204,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 * 当服务器在线时，将包放入 `../crx-quickstart/install` 文件夹中。
 该包会自动安装。
 
-* 使用[包管理器的 HTTP API](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。 请使用 `cmd=install&recursive=true` 以便安装嵌套的包。
+* 使用[包管理器的 HTTP API](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。 请使用 `cmd=install&recursive=true` 以便安装嵌套的包。
 
   >[!NOTE]
   >
@@ -238,7 +238,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. 备份现有环境
 
-1. 备份[Adobe CRX存储库和数据库架构](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)。
+1. 备份[Adobe CRX存储库和数据库架构](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)。
 
 >[!NOTE]
 >
@@ -269,7 +269,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 1. 如果实例处于更新模式（即由早期版本升级而来），请在安装前先重启该实例。 如果实例已长时间运行，Adobe 建议先重启。
 1. 在安装之前，请为您的 [!DNL Experience Manager] 实例创建快照或执行一次全新的备份。
 1. 从[软件分发](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)下载服务包。<!-- UPDATE FOR EACH NEW RELEASE -->
-1. 打开包管理器，然后选择&#x200B;**[!UICONTROL 上传包]**&#x200B;以上传该包。 若要了解详细信息，请参阅[包管理器](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。
+1. 打开包管理器，然后选择&#x200B;**[!UICONTROL 上传包]**&#x200B;以上传该包。 若要了解详细信息，请参阅[包管理器](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。
 1. 选择该包，然后选择&#x200B;**[!UICONTROL 安装]**。
 
 **自动安装**
@@ -277,7 +277,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 可以使用两种不同的方法自动安装[!DNL Experience Manager] Service Pack。<!--  UPDATE FOR EACH NEW RELEASE -->
 
 * 当服务器在线时，将包放入 `../crx-quickstart/install` 文件夹中。 该包会自动安装。
-* 使用[包管理器的 HTTP API](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。 请使用 `cmd=install&recursive=true` 以便安装嵌套的包。
+* 使用[包管理器的 HTTP API](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。 请使用 `cmd=install&recursive=true` 以便安装嵌套的包。
 
   >[!NOTE]
   >
