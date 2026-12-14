@@ -23,9 +23,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: d54bbb093ae561356a73044f9e6fa8e2f8caf6f1
+source-git-commit: 1e0d5f428b3513e3bf5e62d1b03e93d1b9052a5a
 workflow-type: tm+mt
-source-wordcount: '8287'
+source-wordcount: '8308'
 ht-degree: 12%
 ---
 # [!DNL Adobe Experience Manager]6.5 最新服务包发行说明 {#aem-service-pack-release-notes}
@@ -71,6 +71,8 @@ Service Pack 26的主要功能亮点包括：
 > 对于经典AEM 6.5上的客户，Service Pack 26提供了连续性，同时通过AEM 6.5 LTS工作流继续提供支持和维护。 标准（2027年2月）和扩展（2028年2月）支持涵盖Service Pack 26，该版本仅接收安全修复。
 >
 >Adobe提供资源以帮助您过渡到AEM 6.5 LTS或AEM as a Cloud Service，并使用最新的AI创新来提高工作效率并优化新受众。
+>
+>另请参阅[有关AEM 6.5 LTS的常见问题解答](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65-lts/content/release-notes/faq)。
 
 <!-- UPDATE FOR EACH NEW RELEASE -->
 

@@ -1,6 +1,6 @@
 ---
-title: AEM Forms 补丁安装说明
-description: AEM Forms 服务包在 OSGi 和 JEE 环境中的安装说明
+title: AEM Forms修补程序安装说明
+description: 适用于OSGi和JEE环境的AEM Forms服务包安装说明。
 solution: Experience Manager
 feature: Release Information
 role: User,Admin,Developer
@@ -21,17 +21,18 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
+source-git-commit: 24e0a5b3ec2d9d63a10e8e155788c1c8dfd6b9d4
 workflow-type: tm+mt
-source-wordcount: '2296'
-ht-degree: 56%
+source-wordcount: '2291'
+ht-degree: 55%
 ---
-# AEM 6.5 Forms 服务包安装说明 {#aem-form-patch-installation-instructions}
+# AEM Forms修补程序安装说明 {#aem-forms-patch-installation-instructions}
+
 
 ## 发行版信息
 
 | 产品 | Adobe Experience Manager 6.5 Forms |
-|---|---|
+| --- | --- |
 | 版本 | 6.5.25.0 |
 | 类型 | 服务包发行 |
 | 日期 | 2026年6月10日 |
@@ -126,7 +127,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 1. 阅读服务包摘要信息，然后单击&#x200B;**[!UICONTROL 下一步]**。
 1. 阅读“Pre-Installation Summary”信息，然后单击 **[!UICONTROL Install]**。
 1. 安装完成后，单击 **[!UICONTROL Next]** 以将快速修补程序更新应用到已安装的文件。
-1. **[仅适用于Windows]：**&#x200B;执行以下步骤之一：
+1. **仅适用于Windows：**&#x200B;执行以下步骤之一：
 
    * 在单击&#x200B;**[!UICONTROL 完成]**&#x200B;之前，取消选择&#x200B;**启动配置管理器**&#x200B;选项。 使用 `[aem-forms root]\configurationManager\bin` 中的 **ConfigurationManager.bat** 文件运行&#x200B;**配置管理器**。
 
@@ -136,7 +137,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* 更新或替换 **ConfigurationManager.bat** 文件可以避免手动更新 .lax 文件。
 
-1. **[仅基于Unix]：**&#x200B;默认情况下，系统选中&#x200B;**启动配置管理器**&#x200B;复选框。 单击&#x200B;**[!UICONTROL 完成]**&#x200B;可立即运行配置管理器，或者如果希望稍后再运行&#x200B;**配置管理器**，请在单击&#x200B;**[!UICONTROL 完成]**&#x200B;之前取消选中&#x200B;**启动配置管理器**&#x200B;选项。 您也可以稍后通过运行 `[AEM_forms_root]/configurationManager/bin` 目录下的相应脚本来启动&#x200B;**配置管理器**。
+1. **仅基于Unix：**&#x200B;默认情况下，系统选中&#x200B;**Start Configuration Manager**&#x200B;复选框。 单击&#x200B;**[!UICONTROL 完成]**&#x200B;可立即运行配置管理器，或者如果希望稍后再运行&#x200B;**配置管理器**，请在单击&#x200B;**[!UICONTROL 完成]**&#x200B;之前取消选中&#x200B;**启动配置管理器**&#x200B;选项。 您也可以稍后通过运行 `[AEM_forms_root]/configurationManager/bin` 目录下的相应脚本来启动&#x200B;**配置管理器**。
 
 1. 根据您的应用程序服务器，选择以下文档之一，然后按照&#x200B;*配置和部署AEM Forms*&#x200B;部分中的说明操作。
 
@@ -303,7 +304,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++
 
-## 疑难解答
+## 故障排除
 
 * 如果在安装Service Pack期间退出包管理器UI **上的**&#x200B;对话框，要访问部署，请等待错误日志稳定下来。 等待与卸载更新程序捆绑包相关的特定日志，然后确认安装成功。 通常，该问题会在 Safari 浏览器中出现，但也可能会在其他浏览器中间歇出现。
 

@@ -23,10 +23,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: 095cb8e03dc9de007ce81380c8688150d4ec94cb
 workflow-type: tm+mt
-source-wordcount: '593'
-ht-degree: 90%
+source-wordcount: '594'
+ht-degree: 69%
 ---
 # AEM Forms JEE 补丁安装程序 {#aem-forms-jee-patch-installer}
 
@@ -42,7 +42,7 @@ AEM 6.5 Forms JEE 补丁安装程序包含此补丁发布之前 AEM 6.5 Forms JE
 
 * AEM 6.5 Forms
 
-## 安装和配置补丁 {#installing-and-configuring-the-patch}
+## 安装和配置修补程序 {#installing-and-configuring-the-patch}
 
 1. 请先备份 &lt;*AEM_forms_root*>/deploy 文件夹。 如果您决定卸载快速修补程序，则必须执行此操作。
 1. 停止应用程序服务器。
@@ -63,7 +63,7 @@ AEM 6.5 Forms JEE 补丁安装程序包含此补丁发布之前 AEM 6.5 Forms JE
    这会启动安装向导，引导您完成安装。
 
 1. 在“Introduction”面板上，单击 **[!UICONTROL Next]**。
-1. 在&#x200B;**选择安装文件夹**&#x200B;屏幕上，确认默认显示的位置是否正确匹配您现有的安装，或单击&#x200B;**[!UICONTROL 浏览]**&#x200B;选择 AEM Forms 安装的替代文件夹，然后单击&#x200B;**[!UICONTROL 下一步]**。
+1. 在&#x200B;**选择安装文件夹**&#x200B;屏幕上，验证显示的默认位置对于您的现有安装是否正确，或者单击&#x200B;**[!UICONTROL 浏览]**&#x200B;以选择安装AEM Forms的替代文件夹，然后单击&#x200B;**[!UICONTROL 下一步]**。
 1. 阅读“Quick Fix Patch Summary”信息，然后单击 **[!UICONTROL Next]**。
 1. 阅读“Pre-Installation Summary”信息，然后单击 **[!UICONTROL Install]**。
 1. 安装完成后，单击 **[!UICONTROL Next]** 以将快速修补程序更新应用到已安装的文件。
@@ -80,9 +80,9 @@ AEM 6.5 Forms JEE 补丁安装程序包含此补丁发布之前 AEM 6.5 Forms JE
 
 1. **[仅适用于基于 Unix 的系统]：**
 
-   * 默认情况下会选中&#x200B;**启动配置管理器**&#x200B;复选框。 单击&#x200B;**[!UICONTROL 完成]**&#x200B;可立即运行配置管理器，或者如果希望稍后再运行&#x200B;**配置管理器**，请在单击&#x200B;**[!UICONTROL 完成]**&#x200B;之前取消选中&#x200B;**启动配置管理器**&#x200B;选项。 您也可以稍后通过运行 `[AEM_forms_root]/configurationManager/bin` 目录下的相应脚本来启动&#x200B;**配置管理器**。
+   * 默认情况下，系统会选中&#x200B;**启动配置管理器**&#x200B;复选框。 单击&#x200B;**[!UICONTROL 完成]**&#x200B;可立即运行配置管理器，或者如果希望稍后再运行&#x200B;**配置管理器**，请在单击&#x200B;**[!UICONTROL 完成]**&#x200B;之前取消选中&#x200B;**启动配置管理器**&#x200B;选项。 您也可以稍后通过运行 `[AEM_forms_root]/configurationManager/bin` 目录下的相应脚本来启动&#x200B;**配置管理器**。
 
-1. 根据您所使用的应用程序服务器，选择以下文档之一，并按&#x200B;*配置和部署 AEM Forms* 部分的说明进行操作。
+1. 根据您的应用程序服务器，选择以下文档之一，然后按照&#x200B;*配置和部署AEM Forms*&#x200B;部分中的说明操作。
 
    * [安装和部署AEM forms for JBoss®](https://www.adobe.com/go/learn_aemforms_installJBoss_65_cn)
    * [安装和部署AEM forms for WebSphere®](https://www.adobe.com/go/learn_aemforms_installWebSphere_65_cn)
@@ -93,7 +93,7 @@ AEM 6.5 Forms JEE 补丁安装程序包含此补丁发布之前 AEM 6.5 Forms JE
 
 ### SAML 配置 {#saml-configurations}
 
-如果您已配置了 SAML 身份验证，并在处理大型 IDP 元数据时遇到问题，请在安装补丁后执行以下操作：
+如果配置了SAML身份验证并且遇到大型IDP元数据问题，请在安装修补程序后执行以下操作：
 
 1. 在应用程序服务器中设置以下系统属性：\
    `um.saml.enable.large.xml=true`
@@ -102,7 +102,7 @@ AEM 6.5 Forms JEE 补丁安装程序包含此补丁发布之前 AEM 6.5 Forms JE
 
 >[!NOTE]
 >
-> 建议使用 “Ctrl + C” 命令重新启动 SDK。 如果使用其他方式（例如停止 Java 进程）重新启动 AEM SDK，则可能会导致 AEM 开发环境出现不一致情况。
+> 建议使用“Ctrl + C”键盘快捷键停止SDK。 使用替代方法重新启动AEM SDK，例如，停止Java进程，会导致AEM开发环境不一致。
 
 ## 受影响的模块 {#impacted-modules}
 
