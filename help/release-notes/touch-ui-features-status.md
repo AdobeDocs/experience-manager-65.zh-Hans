@@ -21,16 +21,16 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 0ebbe05729efef4b6dab6b77f7176ca7566a352d
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 97%
+source-wordcount: '1144'
+ht-degree: 77%
 ---
 # 触控 UI 功能状态 {#touch-ui-feature-status}
 
-从 Adobe Experience Manager（AEM）6.4 起，[经典 UI 已弃用](../release-notes/deprecated-removed-features.md)。 Adobe 不再对经典 UI 进行任何功能增强，并鼓励用户使用触控 UI 中提供的强大新功能。
+从 Adobe Experience Manager（AEM）6.4 起，[经典 UI 已弃用](../release-notes/deprecated-removed-features.md)。 Adobe不再对经典UI进行任何增强，我们鼓励用户使用触屏UI中提供的新功能。
 
-从 6.0 版本开始，AEM 引入了一种新的用户界面，称为“触控 UI”（Touch UI），该界面与 [!DNL Adobe Experience Cloud] 保持一致，并遵循 Adobe 的整体用户界面规范。 随着功能几乎达到对等，触控 UI 已成为 AEM 的标准用户界面，而传统的桌面式界面则被称为“经典 UI”。
+从版本6.0开始，AEM引入了一个称为“触屏UI”（称为“触屏UI”）的新用户界面，该界面与[!DNL Adobe Experience Cloud]和整个Adobe用户界面准则保持一致。 随着功能接近等同性，此UI已成为AEM中的标准UI，具有称为“经典UI”的旧式面向桌面的界面。
 
 尽管大多数功能已在触控 UI 中提供，但仍有部分功能尚未完善，并会在未来版本中补充。
 
@@ -44,7 +44,7 @@ ht-degree: 97%
 
 >[!NOTE]
 >
->该列表力求完整，但并非详尽无遗。
+>本列表旨在提供完整的文档，但并未列出所有内容。
 
 ## 图例 {#legend}
 
@@ -52,11 +52,11 @@ ht-degree: 97%
 * **大部分提供**：该功能在触控 UI 中基本可用。
 * **缺失**：该功能在触控 UI 中不可用，需使用经典 UI 执行此操作。
 * **已替换**：该功能已被以不同方式进行的新实施所取代。
-* **已移除**：该功能在触控 UI 中已不存在，且不会被替代。
+* **已删除**：触屏UI中不再存在该功能，因此未被替换。
 
 ## 功能状态：站点管理员 {#feature-status-sites-admin}
 
-以下是经典 UI 站点管理员（`/siteadmin`）所具备的功能列表，以及其在触控 UI（`/sites.html`）中的状态。
+此列表汇总了经典UI站点管理员(`/siteadmin`)的功能，以及触屏UI (`/sites.html`)中的状态。
 
 | 功能 | 状态 | 注释 |
 |--- |--- |--- |
@@ -94,7 +94,7 @@ ht-degree: 97%
 
 ## 功能状态：页面编辑器 {#feature-status-page-editor}
 
-以下是经典 UI 页面编辑器（`/cf#`）所具备的功能列表，以及其在触控 UI（`/editor.html`）中的状态。
+此列表是经典UI页面编辑器(`/cf#`)所具有的功能的摘要，以及触屏UI (`/editor.html`)中的状态。
 
 | 功能 | 状态 | 注释 |
 |--- |--- |--- |
@@ -141,11 +141,11 @@ ht-degree: 97%
 
 ## 功能状态：文本、表格和图像编辑器 {#feature-status-text-table-and-image-editors}
 
-以下是经典 UI 文本、表格和图像编辑器具备的功能，以及其在触控 UI 中的状态。
+此列表总结了经典UI文本、表格和图像编辑器所具有的功能以及触屏UI中的状态。
 
 | 功能 | 状态 | 注释 |
-|--- |--- |--- |
-| 富文本编辑器 | 完整 | 可在页面内、对话框及全屏模式下使用。 |
+| --- | --- | --- |
+| 富文本编辑器 | 完整 | 可在原位、对话框中以及全屏中使用。 |
 | 启用/禁用 RTE 插件 | 完整 | 可通过[模板编辑器](/help/sites-authoring/templates.md)完成。 |
 | 在纯文本中使用 RTE | 完整 |  |
 | RTE 插件：链接和锚点 | 完整 |  |
@@ -177,7 +177,7 @@ ht-degree: 97%
 
 ## 功能状态：工具 {#feature-status-tools}
 
-以下是经典 UI 中提供的各类工具及其在触控 UI 中的状态。
+此列表汇总了经典UI包含的各种工具以及触屏UI中的状态。
 
 | 功能 | 状态 | 注释 |
 |--- |--- |--- |
